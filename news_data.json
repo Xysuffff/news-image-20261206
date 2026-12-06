@@ -1,0 +1,169 @@
+{
+  "edition": {
+    "date_long": "Sunday 6 December 2026",
+    "as_of_utc": "2026-12-06 23:59",
+    "label": "FINAL EDITION",
+    "badge": ["DEC 6", "2026"]
+  },
+  "stories": [
+    {
+      "id": 1,
+      "continent": "North America",
+      "region": "United States",
+      "lat": 38.9,
+      "lon": -77.0,
+      "scene": "exchange",
+      "source": "AP",
+      "utc_time": "14:32",
+      "headline": "Fed holds rates steady as inflation cools",
+      "summary": "The Federal Reserve kept its benchmark rate at 4.25–4.5 % for a third straight meeting, citing progress on inflation while noting labour-market resilience. Markets now price a first cut in March."
+    },
+    {
+      "id": 2,
+      "continent": "Europe",
+      "region": "Ukraine",
+      "lat": 50.4,
+      "lon": 30.5,
+      "scene": "conflict",
+      "source": "Reuters",
+      "utc_time": "08:15",
+      "headline": "Kyiv strikes Russian logistics hub in Kursk",
+      "summary": "Ukrainian missiles hit a rail depot near Sudzha, disrupting supply lines for Moscow's northern grouping. Russia acknowledges damage but claims air defences downed most projectiles."
+    },
+    {
+      "id": 3,
+      "continent": "Asia",
+      "region": "China",
+      "lat": 39.9,
+      "lon": 116.4,
+      "scene": "exchange",
+      "source": "Xinhua",
+      "utc_time": "03:00",
+      "headline": "PBoC cuts RRR by 50 bps to spur lending",
+      "summary": "The reserve-requirement reduction injects ~1 tn yuan of liquidity as Beijing targets 5 % GDP growth. Property-sector stimulus measures accompany the move."
+    },
+    {
+      "id": 4,
+      "continent": "Africa",
+      "region": "Sudan",
+      "lat": 15.6,
+      "lon": 32.5,
+      "scene": "disaster",
+      "source": "AFP",
+      "utc_time": "11:40",
+      "headline": "Cholera deaths top 600 in war-torn Sudan",
+      "summary": "WHO warns of a collapsing health system as fighting between SAF and RSF enters its 20th month. Over 1.2 m suspected cases reported since July; aid access remains severely restricted."
+    },
+    {
+      "id": 5,
+      "continent": "South America",
+      "region": "Brazil",
+      "lat": -15.8,
+      "lon": -47.9,
+      "scene": "stadium",
+      "source": "Folha",
+      "utc_time": "18:22",
+      "headline": "Brazil wins Copa América, beats Argentina 2–1",
+      "summary": "Vinícius Jr scores the winner in the 89th minute at the Maracanã. Brazil claims its tenth continental title; Messi's Argentina fall short in his final tournament appearance."
+    },
+    {
+      "id": 6,
+      "continent": "Oceania",
+      "region": "Australia",
+      "lat": -33.9,
+      "lon": 151.2,
+      "scene": "outage",
+      "source": "ABC",
+      "utc_time": "01:55",
+      "headline": "Optus nationwide outage hits 10 m users",
+      "summary": "A core-router software fault cut mobile and broadband for six hours. The ACCC opens an investigation; the government flags tougher telco resilience rules."
+    },
+    {
+      "id": 7,
+      "continent": "Europe",
+      "region": "Germany",
+      "lat": 52.5,
+      "lon": 13.4,
+      "scene": "protest",
+      "source": "DW",
+      "utc_time": "10:05",
+      "headline": "Farmers blockade Berlin over subsidy cuts",
+      "summary": "Thousands of tractors converge on the Brandenburg Gate as the traffic-light coalition's 2027 budget phases out diesel rebates. Scholz promises a 'transition fund' but protesters demand full reversal."
+    },
+    {
+      "id": 8,
+      "continent": "Asia",
+      "region": "Japan",
+      "lat": 35.7,
+      "lon": 139.7,
+      "scene": "tanker",
+      "source": "Kyodo",
+      "utc_time": "22:30",
+      "headline": "Japan restarts Kashiwazaki-Kariwa reactor",
+      "summary": "Unit 7 reaches criticality after a 13-year shutdown following the Niigata earthquake. TEPCO targets commercial output in January; local opposition vows legal challenges."
+    },
+    {
+      "id": 9,
+      "continent": "North America",
+      "region": "Mexico",
+      "lat": 19.4,
+      "lon": -99.1,
+      "scene": "protest",
+      "source": "El Universal",
+      "utc_time": "16:45",
+      "headline": "Sheinbaum sworn in, pledges continuity with reform",
+      "summary": "Claudia Sheinbaum becomes Mexico's first woman president. In her inaugural address she vows to maintain López Obrador's social programmes while strengthening judicial independence."
+    },
+    {
+      "id": 10,
+      "continent": "Africa",
+      "region": "South Africa",
+      "lat": -26.2,
+      "lon": 28.0,
+      "scene": "exchange",
+      "source": "News24",
+      "utc_time": "13:10",
+      "headline": "Rand rallies as GNU passes first budget",
+      "summary": "The government of national unity's maiden budget targets a primary surplus by 2025/26. Markets welcome spending discipline; the rand gains 1.8 % versus the dollar."
+    },
+    {
+      "id": 11,
+      "continent": "Europe",
+      "region": "France",
+      "lat": 48.9,
+      "lon": 2.4,
+      "scene": "protest",
+      "source": "Le Monde",
+      "utc_time": "09:20",
+      "headline": "Barnier survives no-confidence vote by nine votes",
+      "summary": "The prime minister's minority government scrapes through after RN abstains. Pension and immigration bills remain flash-points; fresh elections cannot be ruled out before summer."
+    },
+    {
+      "id": 12,
+      "continent": "Asia",
+      "region": "India",
+      "lat": 28.6,
+      "lon": 77.2,
+      "scene": "stadium",
+      "source": "PTI",
+      "utc_time": "05:30",
+      "headline": "India beats Australia in World Test Championship final",
+      "summary": "Rohit Sharma's side chases 287 at The Oval with three wickets in hand. India claims its first WTC title; Bumrah named player of the match with eight wickets."
+    }
+  ],
+  "ticker": {
+    "markets": [
+      { "value": "S&P 500", "note": "+0.3 %" },
+      { "value": "Nikkei 225", "note": "+1.1 %" },
+      { "value": "FTSE 100", "note": "−0.2 %" },
+      { "value": "Brent crude", "note": "$73.40" },
+      { "value": "Gold", "note": "$2,642" },
+      { "value": "Bitcoin", "note": "$98,400" }
+    ],
+    "sport": [
+      { "value": "Copa América", "note": "Brazil 2–1 Argentina" },
+      { "value": "WTC Final", "note": "India beat Australia" },
+      { "value": "F1 Abu Dhabi", "note": "Verstappen wins" }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+entry.png
+output/
+output2/
+
+# Session transcripts (local only)
+*.json
+!news_data.json
+!world_land.json
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Hermes / agent local data
+.ccode/
